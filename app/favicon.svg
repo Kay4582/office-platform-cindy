@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#bf5a3f"/>
+      <stop offset="1" stop-color="#a04129"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="16.5" ry="16.5" fill="url(#g)"/>
+  <rect x="1.6" y="1.6" width="60.8" height="60.8" rx="15.4" ry="15.4" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="32" y="46.4" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','STSong','SimSun',serif" font-weight="700" font-size="38" fill="#fff8f0">办</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "company": {
+    "name": "OPC",
+    "nameEn": "OPC",
+    "shortName": "OPC"
+  },
+  "platform": {
+    "title": "办公平台",
+    "edition": "",
+    "seal": "例",
+    "bossLabel": "负责人"
+  },
+  "server": {
+    "port": 8792,
+    "statusExpireMinutes": 120
+  },
+  "departments": [
+    { "name": "管理团队", "members": ["partner1", "partner2"] },
+    { "name": "执行团队", "members": ["partner3", "partner4"] }
+  ],
+  "members": [
+    { "id": "partner1", "name": "成员甲", "alias": "MemberA", "role": "岗位一", "dept": "管理团队", "color": "#b0492f", "is_boss": false },
+    { "id": "partner2", "name": "成员乙", "alias": "MemberB", "role": "岗位二", "dept": "管理团队", "color": "#2f6f66", "is_boss": false },
+    { "id": "partner3", "name": "成员丙", "alias": "MemberC", "role": "岗位三", "dept": "执行团队", "color": "#b65b3d", "is_boss": false },
+    { "id": "partner4", "name": "成员丁", "alias": "MemberD", "role": "岗位四", "dept": "执行团队", "color": "#3e6a9e", "is_boss": false },
+    { "id": "boss", "name": "负责人", "alias": "", "role": "负责人", "dept": "—", "color": "#1d2521", "is_boss": true }
+  ]
+}

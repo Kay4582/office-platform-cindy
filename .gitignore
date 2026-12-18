@@ -1,0 +1,22 @@
+# 运行时数据与本地环境（不入库）
+office.db
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.pid
+office.roster.cache.json
+office.roster.cache.json.tmp
+opc_launcher.env
+__pycache__/
+*.pyc
+app/provision_tokens/
+
+# 本地运行备份与源码快照（不入库）
+app/backups/
+
+# R-354 上传头像（本地资源目录，不入库；原有 12 张已跟踪 .jpg 不受影响）
+app/assets/avatars/*.png
+app/assets/avatars/*.jpg
+app/assets/avatars/*.jpeg
+app/assets/avatars/*.webp
